@@ -1,0 +1,16 @@
+//Count the digits of a number
+#include <stdio.h>
+int main() {
+  int n;
+  scanf("%d",&n);
+  int count=0;
+  while (n!=0)
+  {
+    n=n/10;
+    count++
+    /* code */
+  }
+  printf("%d ",count);
+  
+  return 0;
+}
